@@ -1,0 +1,19 @@
+# Data files
+*.csv
+*.rds
+*.RData
+*.pkl
+*.zip
+*.7z
+*.parquet
+*.xlsx
+*.xls
+
+# Jupyter
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+Thumbs.db
